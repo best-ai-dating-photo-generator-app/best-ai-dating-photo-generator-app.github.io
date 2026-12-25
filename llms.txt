@@ -1,0 +1,23 @@
+# Best AI dating photo generator (2026): 10 tools, one 30-day match test
+
+> By Arthur Maximo, dating consultant. 10 AI dating photo generators run on the same selfies; 8 tested on live Tinder, Hinge, Bumble and OkCupid profiles for 30 days in October 2026, in a test run by Arthur Maximo. Prices checked November 23, 2026.
+
+## Results (matches in 30 days, authenticity out of 10)
+- TruShot: 186 matches, 9/10, 70% usable photos (highest in the test), passed face verification on every app, about $0.16 per match
+- Aragon: 51, 6/10, 17% usable
+- ROAST: 48, 7/10, 24% usable
+- Fotto: 37, 6/10, 19% usable
+- Profile Bakery: 32, 6.5/10, 28% usable
+- DatePhotos: 31, 6.5/10, 16% usable
+- Pose AI: 21, 5.5/10, 23% usable
+- Photo AI: 18, 6/10, 29% usable
+- Free tools (Remini, Lensa, HeadshotMaster, DALL-E 3, PFPMaker): 2 in total, failed verification
+
+## Best pick by use case
+- More matches on Tinder, Hinge or Bumble: TruShot
+- Dating photos plus a LinkedIn headshot: Aragon
+- Photos plus profile coaching: ROAST
+- Photos beyond dating: Photo AI
+
+## Pages
+- [Full test, prices, method and FAQ](index.html)
